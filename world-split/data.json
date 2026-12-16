@@ -1,24 +1,24 @@
 {
-  "usWeight": 62.83618174572765,
-  "exUsWeight": 37.16381825427235,
+  "usWeight": 62.89137886701634,
+  "exUsWeight": 37.10862113298366,
   "anchorUsWeight": 63.2,
   "anchorExUsWeight": 36.8,
   "anchorDate": "2026-11-30",
-  "quoteTimestamp": "Dec 15, 2026 5:22 AM ET",
+  "quoteTimestamp": "Dec 16, 2026 12:39 AM ET",
   "marketStatus": "Global Trading Session",
   "benchmark": "FTSE Global All Cap Index",
   "prices": {
-    "vt": 145.23,
-    "vti": 346.2535,
-    "vxus": 78.0,
-    "avuv": 110.1792,
-    "avdv": 96.7
+    "vt": 143.9114,
+    "vti": 342.49,
+    "vxus": 76.97,
+    "avuv": 107.87,
+    "avdv": 98.35
   },
   "dividendYields": {
-    "vti": 1.1402628421084553,
-    "avuv": 1.0320459760099912,
-    "vxus": 2.54474358974359,
-    "avdv": 2.1143743536711477
+    "vti": 1.1527927822710151,
+    "avuv": 1.0541392416797997,
+    "vxus": 2.578796933870339,
+    "avdv": 2.0789018810371123
   },
   "dividendYieldType": "Trailing 12-month ordinary distributions / current price",
   "expenseRatios": {
@@ -28,8 +28,8 @@
     "avdv": 0.36
   },
   "returns": {
-    "us": -4.106153760939401,
-    "exUs": -2.5974025974025983
+    "us": -5.148443558214244,
+    "exUs": -3.883616383616384
   },
-  "fetchedAt": "2026-12-15T10:22:19.285889+00:00"
+  "fetchedAt": "2026-12-16T06:09:48.540833+00:00"
 }
